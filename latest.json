@@ -6,6 +6,7 @@
   "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
   "context_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/#:~:text=a%20little%20bit%20more,a%20bridge",
   "verification": "primary",
+  "auto_publish": true,
   "note": "Excerpt of a 16-word sentence, checked against the CBS transcript.",
   "generated_at": "2026-12-14T11:10:00+01:00"
 }

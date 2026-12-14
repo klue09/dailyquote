@@ -18,7 +18,8 @@ Daily quote about AI for [klueter.net](https://klueter.net).
 | `source_url`   | Primary source (https)                                                   |
 | `context_url`  | Same source with a text fragment that highlights the full statement      |
 | `verification` | `primary` (checked against primary source) or `secondary`                |
+| `auto_publish` | `true`: published automatically; `false`: waits for manual approval      |
 | `note`         | Optional note for the approval page                                      |
 | `generated_at` | Time of the run (ISO 8601)                                               |
 
-Publication on klueter.net happens only after manual approval.
+Quotes with `auto_publish: true` are published on klueter.net automatically; all others only after manual approval.

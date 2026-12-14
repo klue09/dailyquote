@@ -4,7 +4,7 @@ Daily quote about AI for [klueter.net](https://klueter.net).
 
 ## Files
 
-- `latest.json` – today's candidate, read by `approve.php` on klueter.net
+- `latest.json` – current quote
 - `quotes/YYYY-MM-DD.json` – archive, one file per quote date (the day the statement was made)
 
 ## Format

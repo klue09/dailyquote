@@ -1,6 +1,6 @@
 # dailyquote
 
-Daily quote about AI for [klueter.net](https://klueter.net), researched and verified each morning by Claude.
+Daily quote about AI for [klueter.net](https://klueter.net).
 
 ## Files
 
@@ -21,4 +21,4 @@ Daily quote about AI for [klueter.net](https://klueter.net), researched and veri
 | `note`         | Optional note for the approval page                                      |
 | `generated_at` | Time of the run (ISO 8601)                                               |
 
-Publication on klueter.net happens only after manual approval via `approve.php`.
+Publication on klueter.net happens only after manual approval.

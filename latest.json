@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-13",
-  "date": "2026-12-13",
-  "quote": "…more like growing a plant than it is like designing a bridge.",
-  "attribution": "Dario Amodei, CEO of Anthropic, in an interview with Ross Douthat on CBS’s 60 Minutes on December 13, 2026, explaining why frontier AI models are far less predictable than conventional software",
-  "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
-  "context_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/#:~:text=a%20little%20bit%20more,a%20bridge",
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "quote": "…it’s totally right for us to launch this conservatively, with lots of safeguards",
+  "attribution": "Sam Altman, CEO of OpenAI, in an interview with Bloomberg News published on December 14, 2026, on launching Skydive, a ChatGPT feature that lets users control their computer by voice",
+  "source_url": "https://uk.finance.yahoo.com/news/openai-let-users-control-computers-190009743.html",
+  "context_url": "https://uk.finance.yahoo.com/news/openai-let-users-control-computers-190009743.html#:~:text=In%20fact%2C,lots%20of%20safeguards",
   "verification": "primary",
-  "auto_publish": true,
-  "note": "Excerpt of a 16-word sentence, checked against the CBS transcript.",
-  "generated_at": "2026-12-14T11:10:00+01:00"
+  "auto_publish": false,
+  "note": "Excerpt; full sentence begins “In fact,”. Checked against Bloomberg’s article as syndicated on Yahoo Finance (bloomberg.com not reachable); first published December 14, interview date not stated.",
+  "generated_at": "2026-12-15T06:20:00+01:00"
 }

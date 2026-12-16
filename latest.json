@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-14",
-  "date": "2026-12-14",
-  "quote": "…it’s totally right for us to launch this conservatively, with lots of safeguards",
-  "attribution": "Sam Altman, CEO of OpenAI, in an interview with Bloomberg News published on December 14, 2026, on launching Skydive, a ChatGPT feature that lets users control their computer by voice",
-  "source_url": "https://uk.finance.yahoo.com/news/openai-let-users-control-computers-190009743.html",
-  "context_url": "https://uk.finance.yahoo.com/news/openai-let-users-control-computers-190009743.html#:~:text=In%20fact%2C,lots%20of%20safeguards",
-  "verification": "primary",
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "quote": "There are things that I think if someone does, there should be liability for",
+  "attribution": "Sam Altman, CEO of OpenAI, in a Fox Business interview on December 15, 2026, saying that AI executives should face liability in some cases",
+  "source_url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
+  "context_url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26#:~:text=There%20are%20things%20that,liability%20for",
+  "verification": "secondary",
   "auto_publish": false,
-  "note": "Excerpt; full sentence begins “In fact,”. Checked against Bloomberg’s article as syndicated on Yahoo Finance (bloomberg.com not reachable); first published December 14, interview date not stated.",
-  "generated_at": "2026-12-15T06:20:00+01:00"
+  "note": "Wording taken from Fox News live blog of December 15, 2026; date confirmed by Fox Business clip (foxbusiness.com/video/6409766263112), but no transcript available to check the wording against the original.",
+  "generated_at": "2026-12-16T05:59:37+01:00"
 }

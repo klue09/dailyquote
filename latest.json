@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-15",
-  "date": "2026-12-15",
-  "quote": "There are things that I think if someone does, there should be liability for",
-  "attribution": "Sam Altman, CEO of OpenAI, in a Fox Business interview on December 15, 2026, saying that AI executives should face liability in some cases",
-  "source_url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
-  "context_url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26#:~:text=There%20are%20things%20that,liability%20for",
-  "verification": "secondary",
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "quote": "Germany already has a decisive competitive advantage: the data from its industrial production",
+  "attribution": "Niklas Veltkamp, member of the executive board of the German digital association Bitkom, in a press statement on December 16, 2026, reacting to the federal cabinet’s new robotics roadmap and urging Germany to build its own AI models for robots (translated from German)",
+  "source_url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zu-deutschen-KI-Modellen-fuer-Roboter",
+  "context_url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zu-deutschen-KI-Modellen-fuer-Roboter#:~:text=Einen%20entscheidenden%20Wettbewerbsvorteil%20hat,industriellen%20Produktion",
+  "verification": "primary",
   "auto_publish": false,
-  "note": "Wording taken from Fox News live blog of December 15, 2026; date confirmed by Fox Business clip (foxbusiness.com/video/6409766263112), but no transcript available to check the wording against the original.",
-  "generated_at": "2026-12-16T05:59:37+01:00"
+  "note": "Translated from German; original: “Einen entscheidenden Wettbewerbsvorteil hat Deutschland bereits: die Daten aus seiner industriellen Produktion.” Wording and date checked against the Bitkom press release dated Berlin, December 16, 2026.",
+  "generated_at": "2026-12-17T06:01:59+01:00"
 }

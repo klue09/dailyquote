@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-16",
-  "date": "2026-12-16",
-  "quote": "Germany already has a decisive competitive advantage: the data from its industrial production",
-  "attribution": "Niklas Veltkamp, member of the executive board of the German digital association Bitkom, in a press statement on December 16, 2026, reacting to the federal cabinet’s new robotics roadmap and urging Germany to build its own AI models for robots (translated from German)",
-  "source_url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zu-deutschen-KI-Modellen-fuer-Roboter",
-  "context_url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zu-deutschen-KI-Modellen-fuer-Roboter#:~:text=Einen%20entscheidenden%20Wettbewerbsvorteil%20hat,industriellen%20Produktion",
-  "verification": "primary",
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "quote": "The threats from AI are serious. We need to protect our chips…",
+  "attribution": "U.S. Senator Patty Murray, vice chair of the Senate Appropriations Committee, at a Senate Appropriations subcommittee hearing with NIST director Arvind Raman on December 17, 2026, calling for chip protection, accountable AI labs and guardrails worked out with Congress",
+  "source_url": "https://komonews.com/news/local/washington-senator-criticizes-trumps-super-intelligence-rebrand-enemy-comments-artificial-intelligence-ai-si-president-federal-truth-social-children-chatbot-chatgpt-nvidia-safety-underage-explicit-china-chips-export",
+  "context_url": "https://komonews.com/news/local/washington-senator-criticizes-trumps-super-intelligence-rebrand-enemy-comments-artificial-intelligence-ai-si-president-federal-truth-social-children-chatbot-chatgpt-nvidia-safety-underage-explicit-china-chips-export#:~:text=The%20threats%20from%20AI,Congress%20on%20guardrails",
+  "verification": "secondary",
   "auto_publish": false,
-  "note": "Translated from German; original: “Einen entscheidenden Wettbewerbsvorteil hat Deutschland bereits: die Daten aus seiner industriellen Produktion.” Wording and date checked against the Bitkom press release dated Berlin, December 16, 2026.",
-  "generated_at": "2026-12-17T06:01:59+01:00"
+  "note": "Excerpt; full quote: “The threats from AI are serious. We need to protect our chips. We need to hold the labs accountable. We need to work with Congress on guardrails.” Wording taken from KOMO News report dated December 17, 2026 (hearing “Thursday”); no official transcript or press release found. Remark came in the context of criticism of the administration’s “super intelligence” rebrand.",
+  "generated_at": "2026-12-18T05:59:37+01:00"
 }

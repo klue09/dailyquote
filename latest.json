@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-17",
-  "date": "2026-12-17",
-  "quote": "The threats from AI are serious. We need to protect our chips…",
-  "attribution": "U.S. Senator Patty Murray, vice chair of the Senate Appropriations Committee, at a Senate Appropriations subcommittee hearing with NIST director Arvind Raman on December 17, 2026, calling for protection of U.S. AI chips against diversion to China, accountable AI labs and guardrails worked out with Congress",
-  "source_url": "https://komonews.com/news/local/washington-senator-criticizes-trumps-super-intelligence-rebrand-enemy-comments-artificial-intelligence-ai-si-president-federal-truth-social-children-chatbot-chatgpt-nvidia-safety-underage-explicit-china-chips-export",
-  "context_url": "https://komonews.com/news/local/washington-senator-criticizes-trumps-super-intelligence-rebrand-enemy-comments-artificial-intelligence-ai-si-president-federal-truth-social-children-chatbot-chatgpt-nvidia-safety-underage-explicit-china-chips-export#:~:text=The%20threats%20from%20AI,Congress%20on%20guardrails",
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "quote": "Given that we’re seeing stronger demand, I think it does imply somewhat higher interest rates…",
+  "attribution": "John Williams, President of the Federal Reserve Bank of New York, in an interview on CNBC’s “Squawk Box” on December 18, 2026, on demand from AI-related investment and spending pushing up prices",
+  "source_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+  "context_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html#:~:text=Given%20that%20we%E2%80%99re%20seeing,stay%20in%20balance",
   "verification": "secondary",
   "auto_publish": false,
-  "note": "Excerpt; full quote: “The threats from AI are serious. We need to protect our chips. We need to hold the labs accountable. We need to work with Congress on guardrails.” Wording taken from KOMO News report dated December 17, 2026 (hearing “Thursday”); no official transcript or press release found. Remark came in the context of criticism of the administration’s “super intelligence” rebrand.",
-  "generated_at": "2026-12-18T05:59:37+01:00"
+  "note": "Excerpt; CNBC page could not be fetched, wording matched against Investing.com and StockAnalysis reports of the Squawk Box interview (Dec 18, 2026)",
+  "generated_at": "2026-12-19T06:20:00+01:00"
 }

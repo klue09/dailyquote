@@ -1,12 +1,12 @@
 {
   "id": "2026-12-20",
   "date": "2026-12-20",
-  "quote": "…I don’t think we should have a superintelligence out there smarter than human beings…",
-  "attribution": "U.S. Senator Bernie Sanders of Vermont, on CBS News’ “Face the Nation” on December 20, 2026, supporting a pause on advanced AI and a ban on superintelligence",
-  "source_url": "https://www.cbsnews.com/news/bernie-sanders-face-the-nation-transcript-12-20-2026/",
-  "context_url": "https://www.cbsnews.com/news/bernie-sanders-face-the-nation-transcript-12-20-2026/#:~:text=Call%20me%20radical%2C,unforeseen%20consequences",
-  "verification": "primary",
+  "quote": "As AI advances, are we breaking more things than we’re building?",
+  "attribution": "Satya Nadella, Chairman and CEO of Microsoft, in a post on X on December 20, 2026, warning that AI is tilting cybersecurity in favor of attackers and calling for a structural advantage for defenders",
+  "source_url": "https://x.com/satyanadella/status/2134674194805731805",
+  "context_url": "https://x.com/satyanadella/status/2134674194805731805#:~:text=As%20AI%20advances%2C,we%E2%80%99re%20building",
+  "verification": "secondary",
   "auto_publish": false,
-  "note": "Excerpt; full sentence: “Call me radical, but I don’t think we should have a superintelligence out there smarter than human beings with unforeseen consequences.” Wording and date checked against the CBS News transcript. Manual approval because the statement is a politician’s position on a contested policy.",
-  "generated_at": "2026-12-21T05:56:13+01:00"
+  "note": "Replaces the earlier Sanders quote at Andreas’ request. Wording taken from the full text of the post supplied by Andreas; the X page could not be fetched automatically. Date confirmed by the post ID (December 20, 2026, 15:36 UTC) and media reports.",
+  "generated_at": "2026-12-21T08:56:04+01:00"
 }

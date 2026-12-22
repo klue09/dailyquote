@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-20",
-  "date": "2026-12-20",
-  "quote": "As AI advances, are we breaking more things than we’re building?",
-  "attribution": "Satya Nadella, Chairman and CEO of Microsoft, in a post on X on December 20, 2026, warning that AI is tilting cybersecurity in favor of attackers and calling for a structural advantage for defenders",
-  "source_url": "https://x.com/satyanadella/status/2134674194805731805",
-  "context_url": "https://x.com/satyanadella/status/2134674194805731805#:~:text=As%20AI%20advances%2C,we%E2%80%99re%20building",
-  "verification": "secondary",
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "quote": "…in striving to minimize risks, one must not swing over to the other side…",
+  "attribution": "Katherina Reiche, German Federal Minister for Economic Affairs and Energy, in an exclusive interview with Euronews published on December 21, 2026, arguing that artificial intelligence needs guardrails but that regulation must not end up banning AI or making its use impossible",
+  "source_url": "https://de.euronews.com/2026/12/21/wirtschaftsministerin-reiche-uber-industrielle-ki-startups-und-kernenergie",
+  "context_url": "https://de.euronews.com/2026/12/21/wirtschaftsministerin-reiche-uber-industrielle-ki-startups-und-kernenergie#:~:text=Aber%20im%20Bestreben%2C%20Risiken,von%20KI%20landen",
+  "verification": "primary",
   "auto_publish": false,
-  "note": "Replaces the earlier Sanders quote at Andreas’ request. Wording taken from the full text of the post supplied by Andreas; the X page could not be fetched automatically. Date confirmed by the post ID (December 20, 2026, 15:36 UTC) and media reports.",
-  "generated_at": "2026-12-21T08:56:04+01:00"
+  "note": "Excerpt (translated from German): “Aber im Bestreben, Risiken zu minimieren, darf man nicht auf die andere Seite wandern und am Ende in einem Verbot oder einer Verunmöglichung der Anwendung von KI landen.” Interview first published December 21, 2026; recording date not stated.",
+  "generated_at": "2026-12-22T05:57:51+01:00"
 }

@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-21",
-  "date": "2026-12-21",
-  "quote": "…in striving to minimize risks, one must not swing over to the other side…",
-  "attribution": "Katherina Reiche, German Federal Minister for Economic Affairs and Energy, in an exclusive interview with Euronews published on December 21, 2026, arguing that artificial intelligence needs guardrails but that regulation must not end up banning AI or making its use impossible",
-  "source_url": "https://de.euronews.com/2026/12/21/wirtschaftsministerin-reiche-uber-industrielle-ki-startups-und-kernenergie",
-  "context_url": "https://de.euronews.com/2026/12/21/wirtschaftsministerin-reiche-uber-industrielle-ki-startups-und-kernenergie#:~:text=Aber%20im%20Bestreben%2C%20Risiken,von%20KI%20landen",
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "quote": "…the three to five unelected men who are in charge of AI have unprecedented power…",
+  "attribution": "Humorist Simon Rich, screenwriter of the AI film “Artificial,” in an interview on NPR’s Fresh Air published on December 22, 2026, arguing that AI is controlled by a few company leaders who face no regulation",
+  "source_url": "https://www.kuaf.com/2026-12-22/artificial-screenwriter-says-he-wants-to-combat-public-denial-about-ai",
+  "context_url": "https://www.kuaf.com/2026-12-22/artificial-screenwriter-says-he-wants-to-combat-public-denial-about-ai#:~:text=What%20I%20do%20know,in%20human%20history",
   "verification": "primary",
   "auto_publish": false,
-  "note": "Excerpt (translated from German): “Aber im Bestreben, Risiken zu minimieren, darf man nicht auf die andere Seite wandern und am Ende in einem Verbot oder einer Verunmöglichung der Anwendung von KI landen.” Interview first published December 21, 2026; recording date not stated.",
-  "generated_at": "2026-12-22T05:57:51+01:00"
+  "note": "Excerpt from NPR’s Fresh Air transcript (republished by NPR member station KUAF; canonical NPR URL https://www.npr.org/2026/12/22/nx-s1-6088768/artificial-simon-rich could not be opened). Full sentence ends “…have unprecedented power, I think, in human history.” First published December 22, 2026; recording date not stated.",
+  "generated_at": "2026-12-23T05:59:08+01:00"
 }

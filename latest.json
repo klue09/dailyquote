@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-22",
-  "date": "2026-12-22",
-  "quote": "…the three to five unelected men who are in charge of AI have unprecedented power…",
-  "attribution": "Humorist Simon Rich, screenwriter of the AI film “Artificial,” in an interview on NPR’s Fresh Air published on December 22, 2026, arguing that AI is controlled by a few company leaders who face no regulation",
-  "source_url": "https://www.kuaf.com/2026-12-22/artificial-screenwriter-says-he-wants-to-combat-public-denial-about-ai",
-  "context_url": "https://www.kuaf.com/2026-12-22/artificial-screenwriter-says-he-wants-to-combat-public-denial-about-ai#:~:text=What%20I%20do%20know,in%20human%20history",
-  "verification": "primary",
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "quote": "Models are now smarter than people in some important ways…",
+  "attribution": "Sam Altman, CEO of OpenAI, in a post on X on December 23, 2026, proposing a new federal agency that would oversee frontier AI labs and could limit how smart AI can be relative to people",
+  "source_url": "https://x.com/sama/status/2135841878721589325",
+  "context_url": "https://x.com/sama/status/2135841878721589325#:~:text=Models%20are%20now%20smarter,federal%20government",
+  "verification": "secondary",
   "auto_publish": false,
-  "note": "Excerpt from NPR’s Fresh Air transcript (republished by NPR member station KUAF; canonical NPR URL https://www.npr.org/2026/12/22/nx-s1-6088768/artificial-simon-rich could not be opened). Full sentence ends “…have unprecedented power, I think, in human history.” First published December 22, 2026; recording date not stated.",
-  "generated_at": "2026-12-23T05:59:08+01:00"
+  "note": "Excerpt of a longer sentence. The X post could not be fetched; wording and date checked against Fox News and TechCrunch, which both quote it identically.",
+  "generated_at": "2026-12-24T05:56:30+01:00"
 }

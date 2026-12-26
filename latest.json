@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-24",
-  "date": "2026-12-24",
-  "quote": "…a bill that can cause lots of problems but I’m going to sign it",
-  "attribution": "U.S. President Donald Trump, speaking to NBC News by phone on December 24, 2026, about the Export Controls Modernization Act, which Congress passed unanimously to restrict exports of advanced AI chips",
-  "source_url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
-  "context_url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia#:~:text=a%20bill%20that%20can,to%20sign%20it",
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "quote": "…something that cannot be written in computer code or embedded in a microchip",
+  "attribution": "King Charles III, in his Christmas broadcast recorded at Highgrove and aired on December 25, 2026, warning that new technologies such as AI hold potential for great harm as well as good and arguing that what unites people cannot be replicated by machines",
+  "source_url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
+  "context_url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784#:~:text=The%20one%20quality%20they,in%20a%20microchip",
   "verification": "secondary",
   "auto_publish": false,
-  "note": "Excerpt; full quote: “I think it’s a bill that can cause lots of problems but I’m going to sign it.” Said in a phone call with NBC News on Thursday, December 24, 2026, as reported by Axios (NBC page could not be fetched); ABC News reports similar remarks to reporters at Mar-a-Lago the same day. Replaces an earlier Neel Nanda quote at Andreas’ request because Nanda was already quoted on December 19.",
-  "generated_at": "2026-12-25T22:13:46+01:00"
+  "note": "Excerpt; full sentence: “The one quality they all share is something that cannot be written in computer code or embedded in a microchip.” Wording matches ABC News, SBS News and The Independent’s full transcript; the official royal.uk text could not be checked.",
+  "generated_at": "2026-12-26T05:56:15+01:00"
 }

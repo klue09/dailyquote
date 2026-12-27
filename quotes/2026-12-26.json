@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "quote": "…chain-of-thought monitorability is not going to last.",
+  "attribution": "Greg Brockman, President of OpenAI, in an interview with Fortune published on December 26, 2026, warning that the ability to watch AI models’ step-by-step reasoning to spot misbehavior will fade as models grow smarter",
+  "source_url": "https://fortune.com/2026/12/26/openai-chatgpt-greg-brockman-ipo-encryption/",
+  "context_url": "https://fortune.com/2026/12/26/openai-chatgpt-greg-brockman-ipo-encryption/#:~:text=But%20chain%2Dof%2Dthought%20monitorability,going%20to%20last",
+  "verification": "primary",
+  "auto_publish": true,
+  "note": "Excerpt; the sentence begins with “But”. Fortune states the transcript was edited and condensed; the interview date is not given.",
+  "generated_at": "2026-12-27T05:58:00+01:00"
+}

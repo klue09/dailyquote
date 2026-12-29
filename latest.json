@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-27",
-  "date": "2026-12-27",
-  "quote": "We shouldn’t just let it be competition between big companies to make quick profits.",
-  "attribution": "Geoffrey Hinton, Nobel Prize–winning AI pioneer, on a special edition of ABC’s “This Week” titled “AI: The Promise & the Peril” on December 27, 2026, urging governments to control AI risks rather than leave its development to a race among tech giants",
-  "source_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-  "context_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111#:~:text=We%20shouldn%27t%20just%20let,make%20quick%20profits",
-  "verification": "primary",
-  "auto_publish": true,
-  "note": "Full sentence as quoted in ABC News’ own article on the broadcast, published December 27, 2026.",
-  "generated_at": "2026-12-28T06:05:00+01:00"
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "quote": "Whoever wants to disarm technology must also disarm their own heart.",
+  "attribution": "Klaus Krämer, Bishop of Rottenburg-Stuttgart and chair of the German Bishops’ Conference commission for the universal church and migration, in a statement on December 28, 2026, on Pope Leo XIV’s World Day of Peace message, which calls for curbing the use of artificial intelligence in military conflicts (translated from German)",
+  "source_url": "https://www.vaticannews.va/de/kirche/news/2026-12/deutschland-friedensbotschaft-dbk-technik-entwaffnen-volkerrecht.html",
+  "context_url": "https://www.vaticannews.va/de/kirche/news/2026-12/deutschland-friedensbotschaft-dbk-technik-entwaffnen-volkerrecht.html#:~:text=Wer%20die%20Technik%20entwaffnen,eigene%20Herz%20entwaffnen",
+  "verification": "secondary",
+  "auto_publish": false,
+  "note": "Translated from German; wording checked against Vatican News report based on the German Bishops’ Conference statement (DBK press release itself not opened). KNA/katholisch.de quotes other lines of the same statement.",
+  "generated_at": "2026-12-29T05:59:22+01:00"
 }

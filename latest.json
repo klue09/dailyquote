@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-31",
-  "date": "2026-12-31",
-  "quote": "…intelligent computing clusters are springing up, and large models are being iterated and improved",
-  "attribution": "Xi Jinping, President of China, in his 2027 New Year Message broadcast on December 31, 2026, highlighting China’s home-grown AI computing capacity and large language models amid U.S. chip export controls (official English translation from Chinese)",
-  "source_url": "https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html",
-  "context_url": "https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html#:~:text=Our%20own%20intelligent%20computing,iterated%20and%20improved",
-  "verification": "primary",
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "quote": "We need to slow down the development of these advanced models…",
+  "attribution": "Hakeem Jeffries, incoming Speaker of the U.S. House of Representatives, in an interview with the Financial Times published on January 1, 2027, calling for a pause on advanced AI models until the safety of Americans and humanity can be put at the center",
+  "source_url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+  "context_url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38#:~:text=We%20need%20to%20slow,advanced%20models",
+  "verification": "secondary",
   "auto_publish": false,
-  "note": "Excerpt from the official English text published by Xinhua/gov.cn; original speech in Chinese. Political speaker, so manual approval.",
-  "generated_at": "2027-01-01T06:20:00+01:00"
+  "note": "FT original is paywalled and could not be opened; wording matched in Politico, TNW and Reuters reports of January 1, 2027. The sentence continues: “…pause them until we can center the safety of the American people and humanity.”",
+  "generated_at": "2027-01-02T05:58:11+01:00"
 }
